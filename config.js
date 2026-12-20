@@ -89,6 +89,7 @@ const CONFIG = {
 
   // ── Certifications ─────────────────────────────────────
   certifications: [
+    { badge: 'TFA', name: 'HashiCorp Certified: Terraform Associate (004)', issuer: 'HashiCorp', validity: '2026 – 2028' },
     { badge: 'SAA', name: 'AWS Solutions Architect – Associate', issuer: 'Amazon Web Services',  validity: '2026 – 2029' },
     { badge: 'CKA', name: 'Certified Kubernetes Administrator',  issuer: 'Linux Foundation',     validity: '2023 – 2026' },
     { badge: 'CLF', name: 'AWS Certified Cloud Practitioner',    issuer: 'Amazon Web Services',  validity: '2023 – 2026' },
